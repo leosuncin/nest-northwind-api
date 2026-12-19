@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.2.25](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.24...v2.2.25) (2026-12-19)
+
+### Bug Fixes
+
+* **deps:** update dependency mssql to v12.8.5 ([880b634](https://github.com/leosuncin/nest-northwind-api/commit/880b634a39714535deac1ae360f447497b8f38b6))
+
 ## [2.2.24](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.23...v2.2.24) (2026-12-15)
 
 ### Bug Fixes
