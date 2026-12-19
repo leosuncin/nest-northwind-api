@@ -193,8 +193,8 @@ importers:
         specifier: 2.5.0
         version: 2.5.0(@rapiq/adapter-sql@2.5.1(@rapiq/core@2.11.0))(@rapiq/core@2.11.0)(typeorm@1.1.4(mssql@12.8.4))
       '@rapiq/codec-url':
-        specifier: 2.5.1
-        version: 2.5.1(@rapiq/core@2.11.0)(@rapiq/parser-expression@2.5.1(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.5.1(@rapiq/core@2.11.0)))(@rapiq/parser-simple@2.5.1(@rapiq/core@2.11.0))
+        specifier: 2.12.0
+        version: 2.12.0(@rapiq/core@2.11.0)(@rapiq/parser-expression@2.12.0(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.12.0(@rapiq/core@2.11.0)))(@rapiq/parser-simple@2.12.0(@rapiq/core@2.11.0))
       '@rapiq/core':
         specifier: 2.11.0
         version: 2.11.0
@@ -1002,26 +1002,26 @@ packages:
       '@rapiq/adapter-memory':
         optional: true
 
-  '@rapiq/codec-url@2.5.1':
-    resolution: {integrity: sha512-FRyMl3Da0UYhnZoNNHaH4HjfdP87VbXDcF00RmBl7GEyPtwTVCXUvmdFUZ6UHb4VR0WInPRyJQ4lk4CRr95X/Q==}
+  '@rapiq/codec-url@2.12.0':
+    resolution: {integrity: sha512-Iss+p1PN0b9jcEESDVOpbOQ7XPGgCMWrLFJ36JWzm6yyZ9zGn0UDpL6vUE/RNqQyXg4kPqN6CaipVB+GhGcCag==}
     peerDependencies:
-      '@rapiq/core': ^2.5.1
-      '@rapiq/parser-expression': ^2.5.1
-      '@rapiq/parser-simple': ^2.5.1
+      '@rapiq/core': ^2.12.0
+      '@rapiq/parser-expression': ^2.12.0
+      '@rapiq/parser-simple': ^2.12.0
 
   '@rapiq/core@2.11.0':
     resolution: {integrity: sha512-i1nREcxQb5bbjweYtFNGYBFxDEn8p5+qRTPWs/plsVO8p+s/x7fPDeIV7AGVFln+MuAImZgk6gySPBT1fqIjJQ==}
 
-  '@rapiq/parser-expression@2.5.1':
-    resolution: {integrity: sha512-qYzgMxR2skv/7MfcpU0sP3I9Qm1BWR7rgrCVCzcYCjJtqew5lexHMPGkvK90ERUfMhU1tupCUrd5Q7DI0qEQCQ==}
+  '@rapiq/parser-expression@2.12.0':
+    resolution: {integrity: sha512-CmslC3cRNfIgxCRjEa/lU7bNeSuOtkrvK/fyt7IvoAUnBckBHTcF5u341OyqZ+e1BCOnmNgKh3VwUw0aVZi6Lg==}
     peerDependencies:
-      '@rapiq/core': ^2.5.1
-      '@rapiq/parser-simple': ^2.5.1
+      '@rapiq/core': ^2.12.0
+      '@rapiq/parser-simple': ^2.12.0
 
-  '@rapiq/parser-simple@2.5.1':
-    resolution: {integrity: sha512-PrnLQlkar3mWEOgM3FgKs8KJC8vDqHx7GKRoom7OpWpusxuSz8X+SjKIl1BXcVCWcaWVJITF/G//z1RR/JdmXA==}
+  '@rapiq/parser-simple@2.12.0':
+    resolution: {integrity: sha512-SpGXK5ipYyyFrCCjrZHmvWR65YQxQ7BG2ArHPLk988fIn0E5mU28oCyTepocBe5tBDIJNSaywUGB2Of5fOMQ+g==}
     peerDependencies:
-      '@rapiq/core': ^2.5.1
+      '@rapiq/core': ^2.12.0
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     resolution: {integrity: sha512-e+Ebe0WT+9tbXmNKPIiC8YrWAHYwug3m6i4p3rZGGulfZri1jtI4HslT+OZnFf/OIHowWF71DTlHwXBP2SiA7A==}
@@ -3960,12 +3960,12 @@ snapshots:
       change-case: 5.4.4
       typeorm: 1.1.4(mssql@12.8.4)
 
-  '@rapiq/codec-url@2.5.1(@rapiq/core@2.11.0)(@rapiq/parser-expression@2.5.1(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.5.1(@rapiq/core@2.11.0)))(@rapiq/parser-simple@2.5.1(@rapiq/core@2.11.0))':
+  '@rapiq/codec-url@2.12.0(@rapiq/core@2.11.0)(@rapiq/parser-expression@2.12.0(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.12.0(@rapiq/core@2.11.0)))(@rapiq/parser-simple@2.12.0(@rapiq/core@2.11.0))':
     dependencies:
       '@ebec/core': 1.3.2
       '@rapiq/core': 2.11.0
-      '@rapiq/parser-expression': 2.5.1(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.5.1(@rapiq/core@2.11.0))
-      '@rapiq/parser-simple': 2.5.1(@rapiq/core@2.11.0)
+      '@rapiq/parser-expression': 2.12.0(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.12.0(@rapiq/core@2.11.0))
+      '@rapiq/parser-simple': 2.12.0(@rapiq/core@2.11.0)
       pathtrace: 2.2.3
       qs: 6.17.1
 
@@ -3975,14 +3975,15 @@ snapshots:
       destr: 2.0.5
       pathtrace: 2.2.3
 
-  '@rapiq/parser-expression@2.5.1(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.5.1(@rapiq/core@2.11.0))':
+  '@rapiq/parser-expression@2.12.0(@rapiq/core@2.11.0)(@rapiq/parser-simple@2.12.0(@rapiq/core@2.11.0))':
     dependencies:
       '@rapiq/core': 2.11.0
-      '@rapiq/parser-simple': 2.5.1(@rapiq/core@2.11.0)
+      '@rapiq/parser-simple': 2.12.0(@rapiq/core@2.11.0)
 
-  '@rapiq/parser-simple@2.5.1(@rapiq/core@2.11.0)':
+  '@rapiq/parser-simple@2.12.0(@rapiq/core@2.11.0)':
     dependencies:
       '@rapiq/core': 2.11.0
+      pathtrace: 2.2.3
 
   '@rolldown/binding-android-arm-eabi@1.2.19':
     optional: true
