@@ -1,6 +1,6 @@
 services:
   workspace:
-    image: ghcr.io/bare-devcontainer/mise:trixie@sha256:bd48490c9166c9a01381ea45513d8e9ad8de07a80b6a52a2e56c5e9035b99476
+    image: ghcr.io/bare-devcontainer/mise:trixie@sha256:ddceaad965654953dce9a335843ae85ccadcbbe00b39dead8115ac3af592b14c
     command: sleep infinity
     init: true
     volumes:
