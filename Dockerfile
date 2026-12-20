@@ -49,7 +49,7 @@ ARG PORT=3000
 
 WORKDIR /app
 
-COPY --from=11notes/distroless:localhealth@sha256:019eba9d946e89869c4dc17ef03eebb189fd00f38e54aa6260469206d0f6b719 /usr/local/bin/localhealth /usr/local/bin/localhealth
+COPY --from=11notes/distroless:localhealth@sha256:c7c9d04158561bc73470a361c411a6f9883323920fc9af33a7d1224dbd70ff3b /usr/local/bin/localhealth /usr/local/bin/localhealth
 
 COPY package.json .
 COPY --from=build /usr/src/app/node_modules ./node_modules
