@@ -67,7 +67,7 @@
     "typescript": "6.0.3",
     "vitest": "5.1.2"
   },
-  "packageManager": "pnpm@12.30.0",
+  "packageManager": "pnpm@12.30.1",
   "devEngines": {
     "runtime": {
       "name": "node",
@@ -76,7 +76,7 @@
     },
     "packageManager": {
       "name": "pnpm",
-      "version": "12.30.0",
+      "version": "12.30.1",
       "onFail": "download"
     }
   }
