@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.2.28](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.27...v2.2.28) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency @rapiq/core to v2.12.0 ([6704d2f](https://github.com/leosuncin/nest-northwind-api/commit/6704d2f29237d30313bd659c7c1b21f266cea2c7))
+
 ## [2.2.27](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.26...v2.2.27) (2026-12-22)
 
 ### Bug Fixes
