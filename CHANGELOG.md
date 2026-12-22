@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.2.29](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.28...v2.2.29) (2026-12-22)
+
+### Bug Fixes
+
+* **deps:** update dependency @rapiq/codec-url to v2.12.0 ([83bc9b2](https://github.com/leosuncin/nest-northwind-api/commit/83bc9b29a032779e9aeb05eec4e35135d6ed1d8b))
+
 ## [2.2.28](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.27...v2.2.28) (2026-12-22)
 
 ### Bug Fixes
