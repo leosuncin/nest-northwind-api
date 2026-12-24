@@ -57,7 +57,7 @@
     "@types/supertest": "7.2.1",
     "@vitest/coverage-v8": "5.1.2",
     "node-mocks-http": "1.18.1",
-    "oxlint": "1.98.0",
+    "oxlint": "1.99.0",
     "pactum": "3.9.1",
     "prettier": "3.10.3",
     "source-map-support": "0.5.21",
