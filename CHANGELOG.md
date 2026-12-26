@@ -3,6 +3,12 @@
 All notable changes to this project will be documented in this file. See
 [Conventional Commits](https://conventionalcommits.org) for commit guidelines.
 
+## [2.2.30](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.29...v2.2.30) (2026-12-26)
+
+### Bug Fixes
+
+* **deps:** update dependency @nestjs/typeorm to v12.0.4 ([4f09439](https://github.com/leosuncin/nest-northwind-api/commit/4f094391e75adb482f770dd380e58553181e1754))
+
 ## [2.2.29](https://github.com/leosuncin/nest-northwind-api/compare/v2.2.28...v2.2.29) (2026-12-22)
 
 ### Bug Fixes
